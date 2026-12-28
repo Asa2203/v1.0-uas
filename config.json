@@ -1,0 +1,34 @@
+### 3. `config.json`
+
+```json
+{
+  "dataset_handle": "abdallahalidev/plantvillage-dataset",
+  "seed": 42,
+  "image_size": [64, 64],
+  "max_images_per_class": 100,
+  "classes": [
+    "Tomato___healthy",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+  ],
+  "split_ratio": {
+    "train": 0.6,
+    "val": 0.2,
+    "test": 0.2
+  },
+  "training": {
+    "epochs": 15,
+    "batch_size": 32,
+    "optimizer": "adam",
+    "learning_rate": 0.001,
+    "loss": "sparse_categorical_crossentropy"
+  },
+  "models": [
+    "baseline",
+    "proposed",
+    "one_conv",
+    "dense_variant"
+  ],
+  "selected_by_validation": "dense_variant"
+}
